@@ -3,3 +3,4 @@ encrypt.mjs
 *.stl
 .DS_Store
 .agents/
+/versions/
